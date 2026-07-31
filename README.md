@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Bhanu Singh
+# 👋 Hi, I'm DIVYA SINGH
 ## 📊 Aspiring Data Analyst 
 Welcome to my GitHub! I'm passionate about transforming raw data into meaningful insights using Power BI, SQL, Excel, and Python.
 ---
