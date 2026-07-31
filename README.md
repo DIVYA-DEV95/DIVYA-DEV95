@@ -1,16 +1,27 @@
-## Hi there 👋
-
-<!--
-**DIVYA-DEV95/DIVYA-DEV95** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 👋 Hi, I'm Bhanu Singh
+## 📊 Aspiring Data Analyst 
+Welcome to my GitHub! I'm passionate about transforming raw data into meaningful insights using Power BI, SQL, Excel, and Python.
+---
+## 🚀 About Me
+- 🎓 MCA
+- 📊 Aspiring Data Analyst
+- 🌱 Currently Learning: Power BI, SQL, Python & Data Analytics
+- 💡 Interested in Business Intelligence and Data Visualization---
+## 🛠 Tech Stack
+- 📊 Power BI- 🧮 DAX- 🔄 Power Query- 🗄 SQL- 📑 Excel- 🐍 Python- 🐙 Git & GitHub---
+## 📂 Featured Projects
+### 📊 HR Analytics Dashboard
+✔ Employee Attrition Analysis
+✔ Interactive Power BI Dashboard
+✔ KPI Cards
+✔ DAX Measures
+✔ Power Query
+✔ Excel Dataset
+👉 Repository:
+https://github.com/DIVYA-DEV95/HR-Analytics-PowerBI---
+## 📈 Currently Learning
+- Advanced Power BI - SQL - Python for Data Analytics - Excel Dashboard---
+## 📫 Connect With Me
+- GitHub: https://github.com/DIVYA-DEV95
+---
+⭐ Thank you for visiting my profile!
