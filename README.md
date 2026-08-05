@@ -23,7 +23,7 @@ Repository Link: https://github.com/DIVYA-DEV95/swiggy-sales-analysis-python
 ## 📈 Currently Learning
 - Advanced Power BI - SQL - Python for Data Analytics - Excel Dashboard---
 ## 📫 Connect With Me
-- GitHub: https://github.com/DIVYA-DEV95
+-https://github.com/DIVYA-DEV95
 - 
 -www.linkedin.com/in/divya-singh-25a854242
 -
